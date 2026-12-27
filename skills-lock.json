@@ -1,10 +1,73 @@
 {
   "skills": {
+    "canvas-design": {
+      "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "computedHash": "1866477474e694f562261008bb6a817e53f027b6347b062fbd1e2ee2eb83f20d",
+      "skillPath": "skills/canvas-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "clinical-reports": {
+      "commit": "e4e38c16181e688f379e7fbe287a9fae882b447d",
+      "computedHash": "6028c29e6a77bb6517e1d755bd8eb0def2d0c7c4ffd89f82da5f6c4d07957e86",
+      "skillPath": "skills/clinical-reports/SKILL.md",
+      "source": "k-dense-ai/scientific-agent-skills",
+      "sourceType": "github"
+    },
+    "content-strategy": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "36d68269151f5cf18c122516124e9427a1034132a2eb4ba977cb96a6c5ab927c",
+      "skillPath": "skills/content-strategy/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "2446a866518cae9503a96bb691c7233521bb99d0fc54b33a18d8bd8c4555609b",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
     "find-skills": {
       "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
       "computedHash": "049631f8f56e3cab50f24a50e0f05aaa2ba8f0181e68e15b4566dad0e5c03883",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "hook-writer": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "8bed89a2afd944a962b28c6bd2c3480c69c56936d90d5f2ed5e7c5427a1da058",
+      "skillPath": "skills/hook-writer/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "reels-script": {
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "computedHash": "86b79cd2c5bfc5787b685750ab5724fc523c4393680b2594ac9d4fdbf96358b7",
+      "skillPath": "skills/reels-script/SKILL.md",
+      "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "social": {
+      "commit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "computedHash": "04a090089fa5f39d2ddbe1ae1db0548a66101c8a541f8b3874769643bfcef7ad",
+      "skillPath": "skills/social/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "vercel-react-best-practices": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5b2570ca07db182833ba721f0f2c4482370a91a2d4b494050c3388fb8efe6a05",
+      "skillPath": "skills/react-best-practices/SKILL.md",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "skillPath": "skills/web-design-guidelines/SKILL.md",
+      "source": "vercel-labs/agent-skills",
       "sourceType": "github"
     }
   },
