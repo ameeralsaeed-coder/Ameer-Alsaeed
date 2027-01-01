@@ -1,0 +1,41 @@
+{
+  "enabledPlugins": {
+    "taste-skill@taste-skill": true,
+    "last30days@last30days-skill": true,
+    "claude-hud@claude-hud": true,
+    "codex@openai-codex": true,
+    "graphify@graphify": false
+  },
+  "extraKnownMarketplaces": {
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "leonxlnx/taste-skill"
+      }
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
+      }
+    },
+    "claude-hud": {
+      "source": {
+        "source": "github",
+        "repo": "jarrodwatts/claude-hud"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    },
+    "graphify": {
+      "source": {
+        "source": "github",
+        "repo": "graphify-labs/graphify"
+      }
+    }
+  }
+}
