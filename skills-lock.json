@@ -1,10 +1,26 @@
 {
   "skills": {
+    "apify-ultimate-scraper": {
+      "commit": "64aa987a6c6d1609a09aa6ed717c5ba8687e1392",
+      "computedHash": "6737cad7adbd3f91dcf21c33bac2814a1f5887d29d15476f8270e77d309a9c4a",
+      "installMode": "copy",
+      "skillPath": "skills/apify-ultimate-scraper/SKILL.md",
+      "source": "apify/agent-skills",
+      "sourceType": "github"
+    },
     "canvas-design": {
       "commit": "719bc4d770751e89b8937629f83a2f87bcdef070",
       "computedHash": "1866477474e694f562261008bb6a817e53f027b6347b062fbd1e2ee2eb83f20d",
       "skillPath": "skills/canvas-design/SKILL.md",
       "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "caveman": {
+      "commit": "95227c7c981aa64e97c2398cb3d704e2612fe4b7",
+      "computedHash": "b51af74aacdadbc3c2d6bb79f05db58dc521854b87f7ffabd48faf286a81ed31",
+      "installMode": "copy",
+      "skillPath": "skills/caveman/SKILL.md",
+      "source": "JuliusBrussee/caveman",
       "sourceType": "github"
     },
     "clinical-reports": {
@@ -28,6 +44,14 @@
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github"
     },
+    "emil-design-eng": {
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "computedHash": "cfc88d582afa9fc5bce16699a4f7c1cee1728e278cd433e6852f8164650e57ba",
+      "installMode": "copy",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
     "find-skills": {
       "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
       "computedHash": "049631f8f56e3cab50f24a50e0f05aaa2ba8f0181e68e15b4566dad0e5c03883",
@@ -35,11 +59,43 @@
       "source": "vercel-labs/skills",
       "sourceType": "github"
     },
+    "higgsfield-generate": {
+      "commit": "27000402070db19d958789d05b3b52b6f4718d7c",
+      "computedHash": "20fb9cdafbea6900609e4a7f5e0091ed439ba65131dd59b915ff8202a008ca57",
+      "installMode": "copy",
+      "skillPath": "higgsfield-generate/SKILL.md",
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
+    },
     "hook-writer": {
       "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
       "computedHash": "8bed89a2afd944a962b28c6bd2c3480c69c56936d90d5f2ed5e7c5427a1da058",
       "skillPath": "skills/hook-writer/SKILL.md",
       "source": "social-media-skills/skills",
+      "sourceType": "github"
+    },
+    "hyperframes": {
+      "commit": "fc432fcf74e412c4b86f7f32dd6f01c092f63a88",
+      "computedHash": "b6bb5ac329241ab87279d5cf1b721d229ea50b3904e800f9a46856caaa7025f5",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "fc432fcf74e412c4b86f7f32dd6f01c092f63a88",
+      "computedHash": "adeed853cede07fbc7e42ff81d6d4b6360ba561a25e758c67318763e4f5c177e",
+      "installMode": "copy",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "9675a0585dc029209807bc9cf8ae61a3a0999ca2",
+      "computedHash": "d62a3e1c2444b2a21e23bb47384fe38b615616cecafe6026aea2fb78f0b8ed1a",
+      "installMode": "copy",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
       "sourceType": "github"
     },
     "reels-script": {
@@ -54,6 +110,22 @@
       "computedHash": "04a090089fa5f39d2ddbe1ae1db0548a66101c8a541f8b3874769643bfcef7ad",
       "skillPath": "skills/social/SKILL.md",
       "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "text-to-speech": {
+      "commit": "0b96c4747da23706eb3dcd1a305f3424417d3c10",
+      "computedHash": "fec523d1f12af3c06c94783129f2d556fafc9309ee3f13578170f7ef33c5f97e",
+      "installMode": "copy",
+      "skillPath": "text-to-speech/SKILL.md",
+      "source": "elevenlabs/skills",
+      "sourceType": "github"
+    },
+    "ui-ux-pro-max": {
+      "commit": "c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6",
+      "computedHash": "c0ef2d65d90faebbd6e7a6b2a3a0345f88c514d0e457f055dcafe3b90755c89c",
+      "installMode": "copy",
+      "skillPath": ".claude/skills/ui-ux-pro-max/SKILL.md",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
       "sourceType": "github"
     },
     "vercel-react-best-practices": {
